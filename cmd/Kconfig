@@ -2315,7 +2315,7 @@ config HTTPD_DHCP_SERVER
 config HTTPD_SERVER_IP
 	string "Default httpd server address"
 	depends on CMD_HTTPD
-	default "192.168.0.1"
+	default "192.168.1.1"
 
 config HTTPD_SERVER_NETMASK
 	string "Default httpd network mask"
